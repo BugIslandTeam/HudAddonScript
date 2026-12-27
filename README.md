@@ -1,0 +1,2 @@
+# HudAddonScript
+NeteaseAddon HUD script
